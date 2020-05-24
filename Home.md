@@ -1,1 +1,7 @@
-asd
+# "슬기로운 공부생활" Server's Wiki
+> "슬기로운 공부생활" 서버 파트 문서 저장소
+
+## Table of Contents
+
+**Working Guide**
+- [How to use Docker](/wisestudy/wisestudy-server/wiki/How-to-use-Docker)
