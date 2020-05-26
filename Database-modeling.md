@@ -19,4 +19,9 @@ Table: **user**
 
 ![modeling](/wisestudy/wisestudy-document/blob/master/images/db/modeling.png)
 
+**Contraint**
+| Table | Relation | PK, FK |
+| --- | --- | --- |
+| category > user | N:1 | FK: category_id |
+| ... | .... |
 
