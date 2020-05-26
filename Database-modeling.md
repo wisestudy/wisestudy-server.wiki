@@ -17,6 +17,6 @@ Table: **user**
 
 ## 모델링
 
-![modeling](/wisestudy/wisestudy-document/images/db/modeling.png)
+![modeling](/wisestudy/wisestudy-document/blob/master/images/db/modeling.png)
 
 
