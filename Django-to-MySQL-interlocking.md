@@ -1,4 +1,4 @@
-> "슬기로운 공부생활" 서버 개발을 위한 Django에 MySQL 연동 가이드 입니다.
+> > "슬기로운 공부생활" 서버 개발을 위한 Django에 MySQL 연동 가이드 입니다.
 >
 
 ## Table of Contents
@@ -44,17 +44,17 @@
 2. Django settings.py의 DATABASE 수정
    - `vi {Django 프로젝트명}/settings.py`
    - settings.py의 DATABASES 수정
-    DATABASES= {\n
-        'default': {
-	   'ENGINE : 'django.db.backends.mysql',
-	   'NAME':'{mysql이름}'
-	   'USER':'root',
-	   'PASSWORD:'admin',
-	   'HOST':'127.0.0.1',
-	   'PORT':'3306',
-        }
-    }
-3. DB migrate하기
+    > DATABASES= {
+>         'default': {
+> 	   'ENGINE : 'django.db.backends.mysql',
+> 	   'NAME':'{mysql이름}'
+> 	   'USER':'root',
+> 	   'PASSWORD:'admin',
+> 	   'HOST':'127.0.0.1',
+> 	   'PORT':'3306',
+>         }
+>     }
+3. DB migrate하기> 
    - manage.py가 있는 폴더로 와서 `python manage.py migrate` 하면 ok,ok,ok,...가 뜨면서 MySQL과 연동 완료
 
 **MySQL에서 만든 DB테이블을 Django model python code로 가지고 오기**
