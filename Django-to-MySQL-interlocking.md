@@ -63,8 +63,8 @@
 
        }
 
- }
-3. DB migrate하기> 
+  }
+3. DB migrate하기 
    - manage.py가 있는 폴더로 와서 `python manage.py migrate` 하면 ok,ok,ok,...가 뜨면서 MySQL과 연동 완료
 
 **MySQL에서 만든 DB테이블을 Django model python code로 가지고 오기**
