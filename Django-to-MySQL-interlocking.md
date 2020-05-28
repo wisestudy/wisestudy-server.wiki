@@ -44,7 +44,7 @@
 2. Django settings.py의 DATABASE 수정
    - `vi {Django 프로젝트명}/settings.py`
    - settings.py의 DATABASES 수정
-    DATABASES= {
+    DATABASES= {\n
         'default': {
 	   'ENGINE : 'django.db.backends.mysql',
 	   'NAME':'{mysql이름}'
@@ -55,11 +55,11 @@
         }
     }
 3. DB migrate하기
-   - manage.py가 있는 폴더로 와서 'python manage.py migrate' 하면 ok,ok,ok,...가 뜨면서 MySQL과 연동 완료
+   - manage.py가 있는 폴더로 와서 `python manage.py migrate` 하면 ok,ok,ok,...가 뜨면서 MySQL과 연동 완료
 
 **MySQL에서 만든 DB테이블을 Django model python code로 가지고 오기**
 1. MySQL에서 DB 테이블을 만들고
-2. manage.py 파일이 있는곳으로 와서 'python manage.py inspectdb' 를 하게되면 Django model에 맞는 코드가 나오게 되어 복붙을 해서 model을 만들어주면 됩니다.
+2. manage.py 파일이 있는곳으로 와서 `python manage.py inspectdb` 를 하게되면 Django model에 맞는 코드가 나오게 되어 복붙을 해서 model을 만들어주면 됩니다.
 
 
 [Go Home](/wisestudy/wisestudy-server/wiki)
