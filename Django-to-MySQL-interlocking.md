@@ -44,6 +44,7 @@
 2. Django settings.py의 DATABASE 수정
    - `vi {Django 프로젝트명}/settings.py`
    - settings.py의 DATABASES 수정
+      >DATABASES
 > DATABASES= {
 >      'default': {
 > 	   'ENGINE : 'django.db.backends.mysql',
