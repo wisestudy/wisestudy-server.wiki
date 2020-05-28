@@ -24,7 +24,7 @@
 3. python 가상환경 생성
    - `virtualenv {가상환경이름}`
 4. 가상환경 들어가기
-   - source {가상환경이름}/bin/activate
+   - `source {가상환경이름}/bin/activate`
    - 가상환경에 진입했으면 `({가상환경이름}) [root@wisestudy-local wisestudy]#` 이렇게 뜨면 진입 성공
 
    - 가상환경에서 빠져 나오려면 deactivate 명령어 입력
