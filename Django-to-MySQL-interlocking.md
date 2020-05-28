@@ -10,6 +10,7 @@
 - Base: CentOS 7
 - Apps:
   - Django 2.1
+  - DRF 3.11
   - MySQL 5.7.30
   - PyMySQL 0.9.3
 
@@ -28,14 +29,16 @@
 
    - 가상환경에서 빠져 나오려면 deactivate 명령어 입력
 
-**Django , PyMySQL 설치**
+**Django , DRF, PyMySQL 설치**
 1. Django 2.1 install
    - `pip install django==2.1`
 2. PyMySQL 0.9.3 install
    - `pip install pymysql==0.9.3`
-3. Django, PyMySQL 설치 확인
+3. DRF 3.11 install
+   - `pip install djangorestframework==3.11`
+3. Django, DRF, PyMySQL 설치 확인
    - `pip freeze > check.txt ; cat check.txt`
-   - 현재 가상환경에 설치된 파일들중 Django와 PyMySQL 설치 확인
+   - 현재 가상환경에 설치된 파일들중 Django, DRF, PyMySQL 설치 확인
 
 **Django project 생성 및 MySQL 연동**
 1. Django project 생성, 이동
