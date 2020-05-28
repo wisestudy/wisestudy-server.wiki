@@ -45,25 +45,25 @@
    - `vi {Django 프로젝트명}/settings.py`
    - settings.py의 DATABASES 수정
       >DATABASES
-> DATABASES= {
+ DATABASES= {
 
->      'default': {
+      'default': {
 
-> 	   'ENGINE : 'django.db.backends.mysql',
+ 	   'ENGINE : 'django.db.backends.mysql',
 
-> 	   'NAME':'{mysql이름}'
+ 	   'NAME':'{mysql이름}'
 
-> 	   'USER':'root',
+ 	   'USER':'root',
 
-> 	   'PASSWORD:'admin',
+ 	   'PASSWORD:'admin',
 
-> 	   'HOST':'127.0.0.1',
+ 	   'HOST':'127.0.0.1',
 
-> 	   'PORT':'3306',
+ 	   'PORT':'3306',
 
->       }
+       }
 
-> }
+ }
 3. DB migrate하기> 
    - manage.py가 있는 폴더로 와서 `python manage.py migrate` 하면 ok,ok,ok,...가 뜨면서 MySQL과 연동 완료
 
