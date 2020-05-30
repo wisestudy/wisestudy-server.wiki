@@ -5,4 +5,4 @@
 
 **Working Guide**
 - [How to use Docker](/wisestudy/wisestudy-server/wiki/How-to-use-Docker)
-- []()
+- [Django to MySQL interlocking](/wisestudy/wisestudy-server/wiki/Django-to-MySQL-interlocking)
