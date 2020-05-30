@@ -1,7 +1,12 @@
 > "슬기로운 공부생활" 서버 개발을 위한 Django에 MySQL 연동 가이드 입니다.
 
 ## Table of Contents
-- [연동 구성요소](#구성요소)
+- [구성요소](#django-to-mysql-interlocking-구성요소)
+- [사용가이드](#사용-가이드)
+    - [가상환경 만들기](#가상환경-만들기)
+    - [Django, DRF, PyMySQL 설치](#django-drf-pymysql-설치)
+    - [Django project 생성 및 MySQL 연동](#django-project-생성-및-mysql-연동)
+    - [MySQL에서 만든 DB테이블을 Django model python code로 가지고 오기](#mysql에서-만든-db테이블을-django-model-python-code로-가지고-오기)
 
 ## Django to MySQL interlocking 구성요소
 - Base: CentOS 7
@@ -24,12 +29,11 @@
 4. 가상환경 들어가기
    - `source {가상환경이름}/bin/activate`
    - 가상환경에 진입했으면 `({가상환경이름}) [root@wisestudy-local wisestudy]#` 이렇게 뜨면 진입 성공
-
    - 가상환경에서 빠져 나오려면 deactivate 명령어 입력
 
 ---
 
-### Django , DRF, PyMySQL 설치
+### Django, DRF, PyMySQL 설치
 
 1. Django 2.1 install
    - `pip install django==2.1`
