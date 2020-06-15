@@ -10,6 +10,7 @@
 - 1번을 수행하고도 안될시 데이터베이스 삭제
 db.sqlite3 삭제
 
+---
 
 ## 2. api 응답시 한글 깨짐 현상
 
@@ -20,6 +21,7 @@ db.sqlite3 삭제
 : return JsonResponse(serializer.data, safe=False,  json_dumps_params={'ensure_ascii': False})
 - 참고: https://stackoverflow.com/questions/34798703/creating-utf-8-jsonresponse-in-django
 
+---
 
 ## 3. SQLITE3 -> MYSQL로 변경
 
@@ -29,6 +31,7 @@ db.sqlite3 삭제
 - 기본 내장으로 되어있는 sqlite3를 MySql로 변경 (참고: https://myjamong.tistory.com/102)
 - 도커파일 저장한 경로로 가서 docer-compose-mysql.yml 참고하여 django에서 settings.py의 DATABASE 설정변경
 
+---
 
 ## 4. api 응답시 category_id 확인 불가
 
@@ -44,6 +47,7 @@ db.sqlite3 삭제
     ### 해결 방법
     - models.py에 category_id의 데이터타입을 IntegerField ->AutoField로 변경
 
+---
 
 ## 5. 문제5. 도커 활용 미숙 정리
 - docker quick terminal을 켜서 도커를 킴
@@ -59,6 +63,7 @@ db.sqlite3 삭제
 2.  192.168.99.100 의 ip 주소 확인
 3. 웹 상에서 192.168.99.100:8088 들어가면 mysql 확인 가능
 
+---
 
 ## 6. IDE을 VS CODE ->  PyCharm으로 변경
 
