@@ -1,0 +1,1 @@
+[Go home](https://github.com/wisestudy/wisestudy-server/wiki)
