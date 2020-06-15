@@ -6,4 +6,4 @@
 **Working Guide**
 - [How to use Docker](/wisestudy/wisestudy-server/wiki/How-to-use-Docker)
 - [Django to MySQL interlocking](/wisestudy/wisestudy-server/wiki/Django-to-MySQL-interlocking)
-- [django 문제 발생 해결](/wisestudy/wisestudy-server/wiki/django 문제 발생 해결)
+- [Django 문제 발생 해결](/wisestudy/wisestudy-server/wiki/Django 문제 발생 해결)
