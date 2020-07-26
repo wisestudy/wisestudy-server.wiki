@@ -15,6 +15,8 @@
 - api doc
 
 > - endpoint(local) : 127.0.0.1:(port)/swagger
+> - endpoint(local) : 127.0.0.1:(port)/redoc
+
 - aws RDS
 > - endpoint : wisedb.cinqw7ouyrxc.ap-northeast-2.rds.amazonaws.com 
 > - port : 3306
