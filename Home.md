@@ -11,6 +11,7 @@
 - [Django to MySQL interlocking](/wisestudy/wisestudy-server/wiki/Django-to-MySQL-interlocking)
 - [Django 문제발생 해결](/wisestudy/wisestudy-server/wiki/Django-문제발생-해결)
 - [Heroku 배포 이슈](/wisestudy/wisestudy-server/wiki/Heroku-%EB%B0%B0%ED%8F%AC-%EC%9D%B4%EC%8A%88)
+
 **account**
 - api doc
 
