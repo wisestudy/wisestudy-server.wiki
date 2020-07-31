@@ -7,6 +7,6 @@
 - [How to use Docker](/wisestudy/wisestudy-server/wiki/How-to-use-Docker)
 - [Django to MySQL interlocking](/wisestudy/wisestudy-server/wiki/Django-to-MySQL-interlocking)
 - [Django 문제발생 해결](/wisestudy/wisestudy-server/wiki/Django-문제발생-해결)
-- [development, stage, production 실행환경 분리](/wisestudy/wisestudy-server/wiki/development, stage, production 실행환경 분리)
+- [실행환경 분리](/wisestudy/wisestudy-server/wiki/실행환경 분리)
 
 
