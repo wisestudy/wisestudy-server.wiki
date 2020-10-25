@@ -21,7 +21,7 @@
 > - endpoint(local) : 127.0.0.1:(port)/redoc
 
 - aws RDS
-> - endpoint : wisedb.cinqw7ouyrxc.ap-northeast-2.rds.amazonaws.com 
+> - endpoint : wisestudy.cinqw7ouyrxc.ap-northeast-2.rds.amazonaws.com
 > - port : 3306
 > - user : root
 > - password : schwisestudy
